@@ -1,0 +1,223 @@
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>HaikyuuFandom.com</title>
+<link rel="stylesheet" href="css.css">
+</head>
+<body>
+<div class="nav-wrap">
+<nav class="nav" aria-label="Điều hướng chính">
+<div class="brand">⚡ Haikyuu Fandom</div>
+<div class="spacer"></div>
+<div class="nav-list">
+<a class="nav-btn active" data-target="home" href="#home" aria-current="page">Trang chủ</a>
+<a class="nav-btn" data-target="characters" href="#characters">Nhân vật</a>
+<a class="nav-btn" data-target="episodes" href="#episodes">phần phim</a>
+<a class="nav-btn" data-target="movies" href="#movies">Movie / OVA</a>
+</div>
+</nav>
+</div>
+
+<main> 
+  <section id="home"> <div class="hero">
+     <div class="card"> <h1> 🏐fly🪽 </h1>
+       <img src="ảnh nền.jpg" alt="Haikyuu Logo" class="hero-img">
+       <p>Welcom to the world volleyball</p>
+ </div> 
+ <div class="cover"> 
+  <video autoplay muted loop playsinline>
+    <source src="traler.mp4" type="video/mp4">
+    Trình duyệt của bạn không hỗ trợ video.
+  </video>
+</div>
+ </div> 
+</section>
+
+<section id="characters">
+<div class="section-head">
+<h2>Nhân vật</h2>
+<p class="lead">Dàn nhân vật tiêu biểu</p>
+</div>
+  <div class="grid cols-3">
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/hinata2.jpg')"></div><h3>Shoyo Hinata</h3>"tuy tôi không cao ,nhưng tôi có thể nhảy"</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/kageyama2.jpg')"></div><h3>Tobio Kageyama</h3>"chừng nào còn có tôi ở đây ,thì cậu là bất bại"</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/kenma2.jpg')"></div><h3>Kenma Kozume</h3>Tôi không giỏi giao tiếp với mọi người và cũng không muốn tương tác với họ. Tuy nhiên, tôi lại rất quan tâm đến việc người khác nghĩ gì về mình.</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/kurro2.jpg')"></div><h3>Tetsuro Kuroo</h3>Hãy nhớ. Chúng ta là máu. Không bao giờ ngừng chảy. Tiếp tục di chuyển. Tiếp tục mang oxy... Để "bộ não" của chúng ta... có thể hoạt động tốt nhất.</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/bokuto2.jpg')"></div><h3>Kotaro Bokuto</h3>Ba năm qua, tôi đã là át chủ bài của đội - cảm ơn tất cả mọi người. Nhưng chỉ vài ngày nữa thôi, tôi sẽ phải nói lời tạm biệt với tất cả mọi người. Vậy nên, đã đến lúc tôi phải trở thành át chủ bài của đội - chấm hết.</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/ushijima2.jpg')"></div><h3>Wakatoshi Ushijima</h3>Dù các người có năng lực đến đâu, các người cũng sẽ thấy rằng chúng tôi không bao giờ yếu đi.</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/onikawa.jpg')"></div><h3>Toru Oikawa</h3>Tài năng là thứ tự nở rộ, bản năng là thứ phải trui rèn</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/miya2.jpg')"></div><h3>Atsumu Miya</h3>Tất cả những gì bạn cần đều ở ngay đây. Tất cả những gì tôi cần... là cơ bắp của mình!</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/korai2.jpg')"></div><h3>Kourai Hoshiumi</h3>Mặc dù bé là một yếu tố bất lợi trong bóng chuyền đi nữa,nhưng điều đó không phải là yếu tố khiến ai đó vô dụng.</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/sakusa2.jpg')"></div><h3>Kiyoomi Sakusa</h3>Tất cả những gì tôi muốn là được luyện tập và rèn luyện, chăm chút và chú ý đến mọi thứ, hôm nay, ngày mai, và cho đến tận ngày trước trận đấu cuối cùng của tôi. </article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/komori2.jpg')"></div><h3>Motoya Kimori</h3>Mềm mại uyển chuyển đó là cách tôi chơi bóng chuyền.</article>
+    <article class="card"><div class="thumb" style="background-image:url('ảnh dự án/aone.jpg')"></div><h3>Aone Takanobu</h3>tập luyện cho đến khi bức tường thép không thể bị phá vỡ</article>
+  </div>
+</section>
+
+<!-- Popup -->
+<div id="characterModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <div class="character-profile">
+      <div class="profile-img"><img id="charImage" src="" alt=""></div>
+      <div class="profile-info">
+        <h2 id="charName"></h2>
+        <p><strong>Tuổi:</strong> <span id="charAge"></span></p>
+        <p><strong>Vị trí:</strong> <span id="charPosition"></span></p>
+        <p><strong>Số áo:</strong> <span id="charNumber"></span></p>
+        <p><strong>Sở thích:</strong> <span id="charHobby"></span></p>
+        <p> <strong>Trường:</strong> <span id="charSchool"></span>
+         <img id="charSchoolLogo" class="school-logo" src="" alt="Logo trường">
+        </p>
+      </div>
+    </div>
+    <div class="modal-nav">
+      <button id="prevChar">⟵ Trước</button>
+      <button id="nextChar">Sau ⟶</button>
+    </div>
+  </div>
+</div>
+</section>
+
+
+<section id="episodes">
+  <div class="section-head">
+    <h2>Tập phim</h2>
+    <p class="lead">Danh sách season chính</p>
+  </div>
+
+  <div class="grid cols-2">
+
+    <!-- Season 1 -->
+    <div class="episode-card">
+      <div class="card-inner">
+        <div class="card-front" style="background-image:url('ảnh movie/phần 1.jpg')">
+          <h3>Season 1</h3>
+          <button class="flip-btn">Chi tiết</button>
+        </div>
+        <div class="card-back">
+          <h3>Season 1</h3>
+          <p>Hinata Shouyou quyết tâm theo đuổi bóng chuyền và gia nhập đội Karasuno...</p>
+          <a href="https://animevietsub.cam/phim/vua-bong-chuyen-a1158/tap-01-42854.html" target="_blank" class="watch-btn">▶ Xem ngay</a>
+          <button class="close-btn">↩ Quay lại</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Season 2 -->
+    <div class="episode-card">
+      <div class="card-inner">
+        <div class="card-front" style="background-image:url('ảnh movie/phần 2.jpg')">
+          <h3>Season 2</h3>
+          <button class="flip-btn">Chi tiết</button>
+        </div>
+        <div class="card-back">
+          <h3>Season 2</h3>
+          <p>Karasuno có thêm đồng đội mới và bước vào hành trình khốc liệt hơn...</p>
+          <a href="https://animevietsub.cam/phim/haikyuu-second-season-r1-a1161/tap-01-16063.html" target="_blank" class="watch-btn">▶ Xem ngay</a>
+          <button class="close-btn">↩ Quay lại</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Season 3 -->
+    <div class="episode-card">
+      <div class="card-inner">
+        <div class="card-front" style="background-image:url('ảnh movie/phần 3.jpg')">
+          <h3>Season 3</h3>
+          <button class="flip-btn">Chi tiết</button>
+        </div>
+        <div class="card-back">
+          <h3>Season 3</h3>
+          <p>Karasuno đối đầu Shiratorizawa trong trận chung kết để giành vé toàn quốc...</p>
+          <a href="https://animevietsub.cam/phim/haikyu-3rd-season-i3-a1163/tap-01-16088.html" target="_blank" class="watch-btn">▶ Xem ngay</a>
+          <button class="close-btn">↩ Quay lại</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Season 4 -->
+    <div class="episode-card">
+      <div class="card-inner">
+        <div class="card-front" style="background-image:url('ảnh movie/phần 4.jpg')">
+          <h3>Season 4</h3>
+          <button class="flip-btn">Chi tiết</button>
+        </div>
+        <div class="card-back">
+          <h3>Season 4</h3>
+          <p>Kageyama và Tsukishima được gọi vào trại huấn luyện, Karasuno chuẩn bị bước vào giải quốc gia...</p>
+          <a href="https://animevietsub.cam/phim/haikyuu-to-the-top-a3780/tap-01-70360.html" target="_blank" class="watch-btn">▶ Xem ngay</a>
+          <button class="close-btn">↩ Quay lại</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<section id="movies">
+  <div class="section-head">
+    <h2>Movie & OVA</h2>
+    <p class="lead">Danh sách phim điện ảnh và OVA</p>
+  </div>
+
+  <div class="grid cols-2">
+
+    
+    <div class="episode-card">
+      <div class="card-inner">
+        <div class="card-front" style="background-image:url('ảnh movie/movie 5.jpg')">
+          <h3>Haikyu!! Movie: Trận Chiến Bãi Phế Liệu</h3>
+          <button class="flip-btn">Chi tiết</button>
+        </div>
+        <div class="card-back">
+          <h3> HAIKYU!! The Dumpster Battle (2024)</h3>
+          <p>Trường trung học Karasuno và trường trung học Nekoma chính thức đối đầu lần đầu trong vòng thứ ba của Giải vô địch quốc gia mùa xuân. Điều đó có nghĩa là giấc mơ lâu đời của Karasuno và Nekoma đã thành hiện thực! Trận chiến thùng rác, trận chiến giữa quạ và mèo rừng sắp bắt đầu. Sau nhiều trận đấu tập trong năm qua, Shoyo Hinata và Kenma Kozume cuối cùng cũng có cơ hội đấu với nhau trong một trận đấu sẽ kết thúc ngay lập tức nếu họ thua và không thể chơi lại.</p>
+          <a href="https://animevietsub.cam/phim/haikyu-movie-tran-chien-bai-phe-lieu-a5354/xem-phim-99685.html" target="_blank" class="watch-btn">▶ Xem ngay</a>
+          <button class="close-btn">↩ Quay lại</button>
+        </div>
+      </div>
+    </div>
+
+   
+    <div class="episode-card">
+      <div class="card-inner">
+        <div class="card-front" style="background-image:url('ảnh movie/phần special.jpg')">
+          <h3>phần Special :Haikyuu!! Riku vs. Kuu</h3>
+          <button class="flip-btn">Chi tiết</button>
+        </div>
+        <div class="card-back">
+          <h3>Haikyuu!!: Land vs Sky, Haikyuu!!: The Volleyball Way, Haikyuu!!: Ball no Michi (2020)</h3>
+          <p>Tập đặc biệt The Path of the Ball(OVA) và  Land VS Air (OVA) hai tập đặc biệt này được chiếu cùng nhau trong 1 phần phim.</p>
+          <a href="https://animevietsub.cam/phim/haikyuu-riku-vs-kuu-a4127/tap-01-21931.html" target="_blank" class="watch-btn">▶ Xem ngay</a>
+          <button class="close-btn">↩ Quay lại</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<footer>
+  <img src="logo footer.jpg" alt="Haikyuu Logo" class="footer-logo">
+
+  <p>© Haikyuu Web chính chủ</p>
+  <p>Create by: <strong>HKY</strong></p>
+
+  <p>Liên hệ:</p>
+  <ul>
+    <li>
+      <img src="ảnh avata.jpg" alt="Facebook" class="icon">
+      <a href="https://www.facebook.com/profile.php?id=61564787620374" target="_blank">Izumi Noburu</a>
+    </li>
+  </ul>
+</footer>
+
+<script src="js.js"></script>
+</body>
+</html>

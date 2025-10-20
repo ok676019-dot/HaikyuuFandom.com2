@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="csstrangphu.css">
+</head>
+<body>
+  <nav>
+    <ul>
+      <li class="nav-item active" data-section="home">Trang chủ</li>
+      <li class="nav-item" data-section="characters">Nhân vật</li>
+      <li class="nav-item" data-section="episodes">Tập phim</li>
+      <li class="nav-item" data-section="movies">Movie / OVA</li>
+    </ul>
+  </nav>
+
+  <section id="home" class="section active">
+    <h1>Chào mừng đến Trang Chủ</h1>
+  </section>
+
+  <section id="characters" class="section">
+    <h1>Danh sách Nhân Vật</h1>
+  </section>
+
+  <section id="episodes" class="section">
+    <h1>Các Tập Phim</h1>
+  </section>
+
+  <!-- Movie / OVA -->
+  <section id="movies" class="section">
+    <h1>Movie & OVA</h1>
+
+    <div class="movie-item">
+      <div class="movie-info">
+        <h2>Movie 1: Sự Khởi Đầu</h2>
+        <p>Bộ phim mở đầu câu chuyện, hé lộ quá khứ nhân vật chính và lý do mọi thứ bắt đầu.</p>
+        <img src="images/movie1-poster.jpg" alt="Poster Movie 1">
+      </div>
+      <div class="movie-trailer">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+                title="Trailer Movie 1" frameborder="0" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="movie-item">
+      <div class="movie-info">
+        <h2>OVA 1: Tập Đặc Biệt</h2>
+        <p>Tập đặc biệt giải thích các sự kiện giữa phần 1 và phần 2.</p>
+        <img src="images/ova1-poster.jpg" alt="Poster OVA 1">
+      </div>
+      <div class="movie-trailer">
+        <video controls>
+          <source src="video/ova1.mp4" type="video/mp4">
+          Trình duyệt của bạn không hỗ trợ video.
+        </video>
+      </div>
+    </div>
+  </section>
+
+  <!-- Popup trailer -->
+  <div id="trailer-popup" class="popup">
+    <div class="popup-content">
+      <span class="popup-close">&times;</span>
+      <div class="popup-video-container"></div>
+    </div>
+  </div>
+
+  <script src="trangphu.js"></script>
+</body>
+</html>
